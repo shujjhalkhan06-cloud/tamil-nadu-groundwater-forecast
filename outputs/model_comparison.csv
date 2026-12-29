@@ -1,0 +1,9 @@
+Experiment,Model,MAE,RMSE
+Chronological,Persistence (naive),2.073,4.461
+Chronological,Linear Regression,2.108,4.995
+Chronological,Random Forest,2.151,4.649
+Chronological,Gradient Boosting,2.052,4.643
+Unseen stations,Persistence (naive),2.057,3.567
+Unseen stations,Linear Regression,1.751,3.058
+Unseen stations,Random Forest,1.677,3.059
+Unseen stations,Gradient Boosting,1.66,3.032

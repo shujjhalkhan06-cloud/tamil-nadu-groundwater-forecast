@@ -1,0 +1,5 @@
+Model,TP,FP,FN,TN,Precision,Recall,False-warning rate
+Persistence (naive),0,0,32,1084,0.0,0.0,0.0
+Linear Regression,6,32,26,1052,0.158,0.188,0.03
+Random Forest,2,12,30,1072,0.143,0.062,0.011
+Gradient Boosting,1,16,31,1068,0.059,0.031,0.015
