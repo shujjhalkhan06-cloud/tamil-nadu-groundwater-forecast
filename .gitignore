@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+.env
+gwl_manual_quarterly_cgwb_tn_2021_2025.csv
